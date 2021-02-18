@@ -1,7 +1,7 @@
 # Portfolia 📁
 
-<details><summary>iOS</summary>
+<details><summary>📱 iOS</summary>
 
-- [이슈 트래커](https://github.com/boostcamp-2020/Project18-A-iOS/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0%F0%9F%93%8C)
+- [이슈 트래커](https://github.com/devilzCough/Portfolio/wiki/%5B%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84%5D-%EC%9D%B4%EC%8A%88%ED%8A%B8%EB%9E%98%EC%BB%A4)
 
 </details>
